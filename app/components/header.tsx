@@ -6,8 +6,8 @@ export default function Header() {
           <Image 
             src="/assets/logo_dcart_development_2.png" 
             alt="dcartdevelopment logo" 
-            width={125} 
-            height={20} 
+            width={192} 
+            height={172} 
             priority 
             className="w-24 h-auto sm:w-28 md:w-32 lg:w-36"
           />

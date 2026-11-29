@@ -18,7 +18,7 @@ export default function selectedProjects() {
                         <div className="flex flex-col justify-between">
                             <div className="flex flex-col sm:flex-row sm:gap-4 mt-4 mb-4">
                                 <h2 className="text-xl sm:text-2xl font-bold">TaskCurrent - SaaS marketing demonstration project</h2>
-                                <Link className="pt-1 text-[#0066CC] underline whitespace-nowrap" href="https://taskcurrent.vercel.app/" target="_blank">Visit Site</Link>
+                                <Link className="pt-1 text-[#4DA3FF] underline whitespace-nowrap" href="https://taskcurrent.vercel.app/" target="_blank">Visit Site</Link>
                             </div>
                             <p className="mb-4 text-sm sm:text-base"><strong>Taskcurrent</strong> is a custom-built SaaS marketing experience and marketing automation portfolio project that combines modern front-end development, responsive email design, workflow automation, and marketing analytics.</p>
 
