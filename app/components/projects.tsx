@@ -31,7 +31,7 @@ export default function Projects() {
                     </Card>
                     <Card className="mb-4">
                         <Image 
-                            src="/assets/card_image_dreadarchie.png" 
+                            src="/assets/card_image_dreadarchie_v2.png" 
                             alt="Project Image" 
                             width={700} 
                             height={425}
@@ -93,7 +93,7 @@ export default function Projects() {
                         <h2 className="text-xl sm:text-2xl font-bold">Davey Dex</h2>
                         <Link className="pt-1 text-[#0066CC] underline whitespace-nowrap" href="https://www.daveydex.com" target="_blank">Visit Site</Link>
                     </div>
-                    <p className="text-sm sm:text-base"><strong>DaveyDex.com</strong> is a performance-focused artist platform built with HTML,  CSS, and JavaScript, featuring a custom music player powered by a structured JSON data model. Rather than hardcoding assets or relying on third-party embeds.</p>
+                    <p className="text-sm sm:text-base"><strong>DaveyDex.com</strong> is a performance-focused artist platform built with HTML, CSS, and JavaScript, featuring a custom music player powered by a structured JSON data model. Rather than hardcoding assets or relying on third-party embeds.</p>
                     <p className="mb-4 text-sm sm:text-base">I served as the <strong>sole developer</strong>, responsible for <strong>data modeling, front-end architecture, UI/UX design, deployment, and ongoing maintenance</strong>, applying system-level thinking while keeping the implementation lightweight and performant.</p>
                  </div>
                 <div className="flex flex-wrap gap-2 sm:gap-4">
